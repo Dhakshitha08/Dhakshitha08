@@ -5,10 +5,6 @@
   Integrated MSc Software Systems @ PSG College of Technology
 </p>
 
-<p align="center">
-  <a href="https://github.com/Dhakshitha08"><img src="https://img.shields.io/github/followers/Dhakshitha08?label=Followers&style=for-the-badge&logo=github" alt="Followers"/></a>
-  <a href="https://github.com/Dhakshitha08?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-blue?style=for-the-badge&logo=github" alt="Repositories"/></a>
-</p>
 
 ---
 
