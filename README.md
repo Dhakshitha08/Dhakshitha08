@@ -14,10 +14,10 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Third-year, five-year integrated MSc Software Systems student at **PSG College of Technology**
-- 🧠 I build ML systems, quantitative finance tooling, and production-style full-stack applications
-- ⚙️ Interested in low-latency systems, reinforcement learning, and secure software supply chains
-- 🌱 Currently building agentic AI projects and sharpening DSA for placements
+- 🎓 Third-year student in the five-year integrated MSc Software Systems program at **PSG College of Technology**
+- 💻 I enjoy building software end to end, from backend logic to clean, usable interfaces
+- 🌱 Currently strengthening my problem-solving skills and preparing for software engineering roles
+- 🤝 Open to internships, collaborations, and learning from other developers
 
 ---
 
@@ -74,19 +74,10 @@ Risk-scoring tool that detects typosquatted packages across the **PyPI** and **n
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dhakshitha08&show_icons=true&hide_border=true&theme=default" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhakshitha08&layout=compact&hide_border=true&theme=default" alt="Top Languages"/>
-</p>
-
----
-
 ## 📫 Let's Connect
 
 <p>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/Dhakshitha08"><img src="https://img.shields.io/badge/GitHub-Dhakshitha08-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <!-- <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a> -->
-  <!-- <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> -->
 </p>
